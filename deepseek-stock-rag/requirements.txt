@@ -1,0 +1,50 @@
+# ============================================
+# DeepSeek Stock RAG System - Dependencies
+# ============================================
+
+# Vector Database
+chromadb>=0.5.0
+
+# Embedding Models
+sentence-transformers>=3.0.0
+torch>=2.3.0
+
+# LLM API Client
+openai>=1.30.0
+
+# Web Interface
+streamlit>=1.35.0
+
+# Document Processing
+pypdf>=4.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+python-magic-bin>=0.4.14
+
+# Text Splitting
+langchain-text-splitters>=0.2.0
+
+# Keyword Search
+rank-bm25>=0.2.2
+
+# Stock Data APIs
+akshare>=1.18.0
+baostock>=0.9.0
+yfinance>=1.4.0
+
+# Data Processing
+pandas>=3.0.0
+numpy>=2.4.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Interactive Charts
+plotly>=5.22.0
+
+# Chinese Text Processing
+jieba>=0.42.1
+
+# Utilities
+requests>=2.32.0
+tqdm>=4.66.0
